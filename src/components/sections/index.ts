@@ -1,0 +1,8 @@
+export { AboutSection } from './AboutSection'
+export { AchievementsSection } from './AchievementsSection'
+export { CertificationsSection } from './CertificationsSection'
+export { ContactSection } from './ContactSection'
+export { EducationSection } from './EducationSection'
+export { HomeSection } from './HomeSection'
+export { ProjectsSection } from './ProjectsSection'
+export { SkillsSection } from './SkillsSection'
